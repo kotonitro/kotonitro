@@ -19,7 +19,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#34d399&color_dots=#1b1633,#33276b,#5b45b8,#a855f7,#34d399
+            dist/snake.svg?color_snake=#38bdf8&color_dots=#161b22,#0e3a5c,#13649b,#2c9bd9,#7dd3fc
       - name: Publicar en la rama outputs
         uses: crazy-max/ghaction-github-pages@v4
         with:
