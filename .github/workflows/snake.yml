@@ -1,0 +1,29 @@
+name: Serpiente de contribuciones
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # todos los días a las 03:00 UTC
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Generar snake.svg
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#34d399&color_dots=#1b1633,#33276b,#5b45b8,#a855f7,#34d399
+      - name: Publicar en la rama outputs
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: outputs
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
