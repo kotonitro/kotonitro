@@ -3,25 +3,26 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=760&height=42&lines=Desarrollador+de+software;Python+%C2%B7+Go+%C2%B7+TypeScript+%C2%B7+Svelte;Backend%2C+automatizaci%C3%B3n+y+visi%C3%B3n+por+computadora;Desde+Chile" alt="Desarrollador de software · Python · Go · TypeScript · Svelte · Backend, automatización y visión por computadora · Desde Chile" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=760&height=42&lines=Desarrollador+de+software;Egresado+de+la+Universidad+del+B%C3%ADo-B%C3%ADo;Python+%C2%B7+Go+%C2%B7+TypeScript+%C2%B7+Svelte;Linux+%C2%B7+Redes+%C2%B7+Docker;Desde+Chile" alt="Desarrollador de software · Egresado de la Universidad del Bío-Bío · Python · Go · TypeScript · Svelte · Linux · Redes · Docker · Desde Chile" />
 </p>
 
 ## Sobre mí
 
-Desarrollador de software y estudiante de la **Universidad del Bío-Bío**, Chile. Me interesa construir herramientas útiles, automatizaciones y aplicaciones web, con foco en backend, visión por computadora y proyectos open source.
+Desarrollador de software y **egresado de la Universidad del Bío-Bío**, Chile. Me interesa construir herramientas útiles, automatizaciones y aplicaciones web, con foco en backend, visión por computadora y proyectos open source.
 
 - **Stack principal:** Python, Go, TypeScript/Svelte y PostgreSQL.
+- **Sistemas y redes:** manejo de Linux y conocimientos en redes, junto a Docker, Bash y Git.
 - **Actualmente:** trabajando en [GoMarket](https://github.com/kotonitro/GoMarket), un POS y gestor de inventario para minimarket.
 - **Intereses:** automatización, visión por computadora, videojuegos y herramientas para desarrolladores.
 
 <p align="center">
-  <img src="assets/card.svg" width="640" alt="Terminal de Kotonitro: whoami muestra Matías Muñoz, Desarrollador de software, Chile; stack: Python, Go, TypeScript, Svelte y PostgreSQL; enfoque: Backend, Automatización y Visión por computadora." />
+  <img src="assets/card.svg" width="640" alt="Terminal de Kotonitro: whoami muestra Matías Muñoz, Desarrollador de software, Egresado UBB; stack: Python, Go, TypeScript, Svelte y PostgreSQL; skills: Linux, Redes, Docker, Bash y Git; enfoque: Backend, Automatización y Visión por computadora." />
 </p>
 
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,go,ts,js,svelte,nodejs,postgres,docker,git,github,latex,vscode&theme=dark" alt="Python, Go, TypeScript, JavaScript, Svelte, Node.js, PostgreSQL, Docker, Git, GitHub, LaTeX y VS Code" />
+  <img src="https://skillicons.dev/icons?i=py,go,ts,svelte,nodejs,postgres,docker,linux,bash,git,github,latex,vscode&theme=dark" alt="Python, Go, TypeScript, Svelte, Node.js, PostgreSQL, Docker, Linux, Bash, Git, GitHub, LaTeX y VS Code" />
 </p>
 
 ## Proyectos destacados

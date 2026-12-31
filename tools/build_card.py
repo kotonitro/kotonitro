@@ -6,7 +6,7 @@ from svgkit import PathFont, _fmt
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "card.svg"
-W, H = 680, 320
+W, H = 680, 392
 X0 = 32
 SIZE = 18
 
@@ -77,7 +77,7 @@ def main():
         (" · ", SEP),
         ("Desarrollador de software", OUT_TXT),
         (" · ", SEP),
-        ("Chile", OUT_TXT),
+        ("Egresado UBB", VALUE),
     ])
     parts.append(out)
 
@@ -90,18 +90,27 @@ def main():
     ])
     parts.append(out)
 
-    # línea 3: enfoque
-    parts.append(command(224, "cat focus.txt"))
+    # línea 3: sistemas y redes
+    parts.append(command(224, "cat skills.txt"))
     out, _ = segments(None, jb_reg, 256, [
+        ("Linux", VALUE), (" · ", SEP), ("Redes", VALUE), (" · ", SEP),
+        ("Docker", VALUE), (" · ", SEP), ("Bash", VALUE), (" · ", SEP),
+        ("Git", VALUE),
+    ])
+    parts.append(out)
+
+    # línea 4: enfoque
+    parts.append(command(294, "cat focus.txt"))
+    out, _ = segments(None, jb_reg, 326, [
         ("Backend", VALUE), (" · ", SEP), ("Automatización", VALUE),
         (" · ", SEP), ("Visión por computadora", VALUE),
     ])
     parts.append(out)
 
     # prompt final con cursor
-    p, w = glyphs(jb_bold, "$", X0, 296, PROMPT)
+    p, w = glyphs(jb_bold, "$", X0, 368, PROMPT)
     parts.append(p)
-    parts.append(f'<rect class="cursor" x="{_fmt(X0 + w + 8)}" y="280" width="10" height="20" rx="2" fill="{PROMPT}"/>')
+    parts.append(f'<rect class="cursor" x="{_fmt(X0 + w + 8)}" y="352" width="10" height="20" rx="2" fill="{PROMPT}"/>')
 
     defs = '''<defs>
   <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
@@ -112,7 +121,7 @@ def main():
     <stop offset="0" stop-color="#38BDF8" stop-opacity="0.09"/>
     <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
   </radialGradient>
-  <clipPath id="cardClip"><rect x="0.75" y="0.75" width="678.5" height="318.5" rx="15.25"/></clipPath>
+  <clipPath id="cardClip"><rect x="0.75" y="0.75" width="678.5" height="390.5" rx="15.25"/></clipPath>
 </defs>
 <style>
   .cursor { animation: blink 1.15s steps(1, end) infinite; }
@@ -124,8 +133,9 @@ def main():
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
         f'role="img" aria-labelledby="cardTitle cardDesc">\n'
         '<title id="cardTitle">Terminal de Kotonitro</title>\n'
-        '<desc id="cardDesc">Ventana de terminal con: whoami → Matías Muñoz · Desarrollador de software · Chile; '
+        '<desc id="cardDesc">Ventana de terminal con: whoami → Matías Muñoz · Desarrollador de software · Egresado UBB; '
         'cat stack.txt → Python · Go · TypeScript · Svelte · PostgreSQL; '
+        'cat skills.txt → Linux · Redes · Docker · Bash · Git; '
         'cat focus.txt → Backend · Automatización · Visión por computadora.</desc>\n'
         f'{defs}\n' + "\n".join(parts) + "\n</svg>\n"
     )
