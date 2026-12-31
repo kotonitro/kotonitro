@@ -16,7 +16,7 @@ Desarrollador de software y **egresado de la Universidad del Bío-Bío**, Chile.
 - **Intereses:** automatización, visión por computadora, videojuegos y herramientas para desarrolladores.
 
 <p align="center">
-  <img src="assets/card.svg" width="640" alt="Terminal de Kotonitro: whoami muestra Matías Muñoz, Desarrollador de software, Egresado UBB; stack: Python, Go, TypeScript, Svelte y PostgreSQL; skills: Linux, Redes, Docker, Bash y Git; enfoque: Backend, Automatización y Visión por computadora." />
+  <img src="assets/card.svg?v=2" width="640" alt="Terminal de Kotonitro: whoami muestra Matías Muñoz, Desarrollador de software, Egresado UBB; stack: Python, Go, TypeScript, Svelte y PostgreSQL; skills: Linux, Redes, Docker, Bash y Git; enfoque: Backend, Automatización y Visión por computadora." />
 </p>
 
 ## Stack
