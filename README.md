@@ -104,6 +104,7 @@ Desarrollador de software **egresado de Ingeniería Civil en Informática** de l
 <p align="center">
   <a href="https://www.linkedin.com/in/kotonitro"><img src="https://img.shields.io/badge/LinkedIn-kotonitro-0F172A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E293B" alt="LinkedIn: kotonitro" /></a>
   <a href="mailto:matiasmunoz070@gmail.com"><img src="https://img.shields.io/badge/Email-matiasmunoz070@gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1E293B" alt="Correo: matiasmunoz070@gmail.com" /></a>
+  <br />
   <a href="https://github.com/kotonitro"><img src="https://img.shields.io/badge/GitHub-kotonitro-0F172A?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B" alt="GitHub: kotonitro" /></a>
   <a href="https://x.com/kotonitro1"><img src="https://img.shields.io/badge/X-@kotonitro1-0F172A?style=for-the-badge&logo=x&logoColor=white&labelColor=1E293B" alt="X (Twitter): @kotonitro1" /></a>
 </p>
