@@ -73,37 +73,37 @@ def main():
     # línea 1: whoami
     parts.append(command(84, "whoami"))
     out, width = segments(None, jb_reg, 116, [
-        ("Matías Muñoz", STRONG, jb_bold),
+        ("Matías Muñoz Silva", STRONG, jb_bold),
         (" · ", SEP),
         ("Desarrollador de software", OUT_TXT),
         (" · ", SEP),
-        ("Egresado UBB", VALUE),
+        ("Chile", OUT_TXT),
     ])
     parts.append(out)
 
-    # línea 2: stack
-    parts.append(command(154, "cat stack.txt"))
+    # línea 2: formación
+    parts.append(command(154, "cat education.txt"))
     out, _ = segments(None, jb_reg, 186, [
-        ("Python", VALUE), (" · ", SEP), ("Go", VALUE), (" · ", SEP),
-        ("TypeScript", VALUE), (" · ", SEP), ("Svelte", VALUE), (" · ", SEP),
-        ("PostgreSQL", VALUE),
+        ("Egresado de Ingeniería Civil en Informática", VALUE),
+        (" · ", SEP),
+        ("UBB", VALUE),
     ])
     parts.append(out)
 
-    # línea 3: sistemas y redes
-    parts.append(command(224, "cat skills.txt"))
+    # línea 3: stack
+    parts.append(command(224, "cat stack.txt"))
     out, _ = segments(None, jb_reg, 256, [
-        ("Linux", VALUE), (" · ", SEP), ("Redes", VALUE), (" · ", SEP),
-        ("Docker", VALUE), (" · ", SEP), ("Bash", VALUE), (" · ", SEP),
-        ("Git", VALUE),
+        ("Go", VALUE), (" · ", SEP), ("Python", VALUE), (" · ", SEP),
+        ("Django", VALUE), (" · ", SEP), ("PostgreSQL", VALUE), (" · ", SEP),
+        ("MySQL", VALUE), (" · ", SEP), ("Docker", VALUE),
     ])
     parts.append(out)
 
     # línea 4: enfoque
     parts.append(command(294, "cat focus.txt"))
     out, _ = segments(None, jb_reg, 326, [
-        ("Backend", VALUE), (" · ", SEP), ("Automatización", VALUE),
-        (" · ", SEP), ("Visión por computadora", VALUE),
+        ("Backend", VALUE), (" · ", SEP), ("Servidores", VALUE),
+        (" · ", SEP), ("Datos", VALUE), (" · ", SEP), ("Redes", VALUE),
     ])
     parts.append(out)
 
@@ -133,10 +133,10 @@ def main():
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
         f'role="img" aria-labelledby="cardTitle cardDesc">\n'
         '<title id="cardTitle">Terminal de Kotonitro</title>\n'
-        '<desc id="cardDesc">Ventana de terminal con: whoami → Matías Muñoz · Desarrollador de software · Egresado UBB; '
-        'cat stack.txt → Python · Go · TypeScript · Svelte · PostgreSQL; '
-        'cat skills.txt → Linux · Redes · Docker · Bash · Git; '
-        'cat focus.txt → Backend · Automatización · Visión por computadora.</desc>\n'
+        '<desc id="cardDesc">Ventana de terminal con: whoami → Matías Muñoz Silva · Desarrollador de software · Chile; '
+        'cat education.txt → Egresado de Ingeniería Civil en Informática · UBB; '
+        'cat stack.txt → Go · Python · Django · PostgreSQL · MySQL · Docker; '
+        'cat focus.txt → Backend · Servidores · Datos · Redes.</desc>\n'
         f'{defs}\n' + "\n".join(parts) + "\n</svg>\n"
     )
     OUT.write_text(svg, encoding="utf-8")

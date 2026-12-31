@@ -1,38 +1,70 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Banner de Kotonitro: cielo nocturno con luna creciente, constelaciones y montañas; Matías Muñoz · Desarrollador de software" />
+  <img src="assets/banner.svg" width="100%" alt="Banner de Kotonitro: cielo nocturno con luna creciente, constelaciones y montañas; Matías Muñoz Silva · Desarrollador de software" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=760&height=42&lines=Desarrollador+de+software;Egresado+de+la+Universidad+del+B%C3%ADo-B%C3%ADo;Python+%C2%B7+Go+%C2%B7+TypeScript+%C2%B7+Svelte;Linux+%C2%B7+Redes+%C2%B7+Docker;Desde+Chile" alt="Desarrollador de software · Egresado de la Universidad del Bío-Bío · Python · Go · TypeScript · Svelte · Linux · Redes · Docker · Desde Chile" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=760&height=42&lines=Desarrollador+de+software;Egresado+de+Ingenier%C3%ADa+Civil+en+Inform%C3%A1tica;Backend+%C2%B7+Servidores+%C2%B7+Datos;Go+%C2%B7+Python+%C2%B7+PostgreSQL+%C2%B7+Docker;Concepci%C3%B3n%2C+Chile" alt="Desarrollador de software · Egresado de Ingeniería Civil en Informática · Backend, servidores y datos · Go, Python, PostgreSQL y Docker · Concepción, Chile" />
 </p>
 
 ## Sobre mí
 
-Desarrollador de software y **egresado de la Universidad del Bío-Bío**, Chile. Me interesa construir herramientas útiles, automatizaciones y aplicaciones web, con foco en backend, visión por computadora y proyectos open source.
+Desarrollador de software **egresado de Ingeniería Civil en Informática** de la Universidad del Bío-Bío, Chile. Oriento mi trabajo a **backend, servidores y datos**, con dos prácticas profesionales y proyectos desarrollados en Go, Python (Django), PostgreSQL y Docker. Me motiva aprender tecnologías nuevas y construir soluciones que lleguen a producción.
 
-- **Stack principal:** Python, Go, TypeScript/Svelte y PostgreSQL.
-- **Sistemas y redes:** manejo de Linux y conocimientos en redes, junto a Docker, Bash y Git.
-- **Actualmente:** trabajando en [GoMarket](https://github.com/kotonitro/GoMarket), un POS y gestor de inventario para minimarket.
-- **Intereses:** automatización, visión por computadora, videojuegos y herramientas para desarrolladores.
+- **Enfoque:** backend, servidores y datos.
+- **Stack principal:** Go, Python (Django), PostgreSQL, MySQL, Docker y Linux.
+- **Sistemas y redes:** manejo de Linux y conocimientos en redes; Docker Compose, Bash, Git y GitHub Actions.
+- **Idiomas:** español nativo e inglés B2.
+- **Ubicación:** Concepción, Chile.
 
 <p align="center">
-  <img src="assets/card.svg?v=2" width="640" alt="Terminal de Kotonitro: whoami muestra Matías Muñoz, Desarrollador de software, Egresado UBB; stack: Python, Go, TypeScript, Svelte y PostgreSQL; skills: Linux, Redes, Docker, Bash y Git; enfoque: Backend, Automatización y Visión por computadora." />
+  <img src="assets/card.svg" width="640" alt="Terminal de Kotonitro: whoami muestra Matías Muñoz Silva, Desarrollador de software, Chile; education: Egresado de Ingeniería Civil en Informática, UBB; stack: Go, Python, Django, PostgreSQL, MySQL y Docker; enfoque: Backend, Servidores, Datos y Redes." />
 </p>
+
+## Experiencia
+
+**Practicante, Desarrollo de Soluciones Automatizadas** · MasterBase — Remoto  
+*Enero 2026 – Febrero 2026*
+
+- Diseñé e implementé **CuidarT**, un sistema de registro y recordatorios de medicación por correo, puesto en producción.
+- Construí cuatro procesos automatizados (registro y alertas de mañana, tarde y noche) sobre una base de datos documental.
+- Resolví errores de lectura de JSON en las plantillas de correo mediante depuración y limpieza del HTML.
+
+**Practicante, Desarrollador Full Stack** · Centro Clínico Delphi SpA — Concepción, Chile  
+*Diciembre 2024 – Febrero 2025*
+
+- Desarrollé en dupla una aplicación web de ingreso de pacientes que genera un diagnóstico inicial de apoyo para el kinesiólogo.
+- Diseñé el modelo de datos relacional en MySQL para gestionar expedientes clínicos y datos del equipo profesional.
+- Implementé el sistema con Django, HTML, CSS, JavaScript y Docker, cumpliendo el 100 % de los requerimientos funcionales en plazo.
+
+## Formación
+
+**Ingeniería Civil en Informática** · Universidad del Bío-Bío — Concepción, Chile  
+*2022 – 2026 · Egresado; título en trámite (estimado: enero 2027)*
+
+- **Proyecto de título — Yamai:** aplicación web para la gestión de Bill of Lading, contratos y cobros; API y proceso asíncrono en Go, PostgreSQL, extracción de datos desde PDF con OCR (Tesseract) y revisión humana, autenticación JWT, contraseñas con Argon2id y Docker Compose.
+- **Cursos (MasterBase, 2026):** Descubre Automatización, Wizard SmartView 1 y 2, Flex Partner.
 
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,go,ts,svelte,nodejs,postgres,docker,linux,bash,git,github,latex,vscode&theme=dark" alt="Python, Go, TypeScript, Svelte, Node.js, PostgreSQL, Docker, Linux, Bash, Git, GitHub, LaTeX y VS Code" />
+  <img src="https://skillicons.dev/icons?i=go,py,django,postgres,mysql,docker,linux,bash,git,githubactions,svelte,nodejs,ts,react,java&theme=dark" alt="Go, Python, Django, PostgreSQL, MySQL, Docker, Linux, Bash, Git, GitHub Actions, Svelte, Node.js, TypeScript, React y Java" />
 </p>
+
+- **Lenguajes:** Go, Python, SQL, JavaScript, TypeScript, Java, C, HTML y CSS.
+- **Backend:** Django, Gin, GORM, Node.js, Express y APIs REST.
+- **Bases de datos:** PostgreSQL, MySQL y Oracle Database.
+- **Servidores e infraestructura:** Linux, Docker, Docker Compose, Git y GitHub Actions.
+- **Datos y machine learning:** pandas, NumPy, scikit-learn, YOLOv8, OpenCV, Roboflow y Tesseract OCR.
+- **Frontend:** SvelteKit, React y Tailwind CSS.
 
 ## Proyectos destacados
 
 | Proyecto | Descripción | Stack |
 | --- | --- | --- |
-| [**GoMarket**](https://github.com/kotonitro/GoMarket) | POS y gestión de minimarket: ventas, cajas, productos, inventario, clientes, fiados, promociones y roles. | `Go` `Gin` `SvelteKit` `PostgreSQL` |
+| [**GoMarket**](https://github.com/kotonitro/GoMarket) | POS y gestión de minimarket: ventas, cajas, productos, inventario, clientes, fiados, promociones y roles. Backend en Go (Gin, GORM) y PostgreSQL; frontend en SvelteKit; Docker Compose, Nginx y CI con GitHub Actions. | `Go` `Gin` `GORM` `SvelteKit` `PostgreSQL` `Docker` |
+| [**deteccion-cultivos-minecraft-yolo**](https://github.com/kotonitro/deteccion-cultivos-minecraft-yolo) | Detección de madurez de cultivos en capturas de Minecraft con YOLOv8 y OpenCV: 12 clases (4 cultivos × 3 etapas). Dataset propio de 284 imágenes y 4.952 objetos, con un mAP50 de 0,665. | `Python` `YOLOv8` `OpenCV` |
 | [**iwaihime-espanol**](https://github.com/kotonitro/iwaihime-espanol) | Traducción completa al español de la novela visual *Iwaihime* (20.808 líneas) con instalador automático para Steam. | `Python` `Batchfile` |
 | [**laboratorio-del-alquimista**](https://github.com/kotonitro/laboratorio-del-alquimista) | Automatizador de alquimia para *Kingdom Come: Deliverance II*: recetario, calibración de cámara, tiempos que aprende solo y parada de emergencia con F12. | `Python` `tkinter` |
-| [**deteccion-cultivos-minecraft-yolo**](https://github.com/kotonitro/deteccion-cultivos-minecraft-yolo) | Detección de madurez de cultivos en capturas de Minecraft con YOLOv8 y OpenCV: 12 clases (4 cultivos × 3 etapas) para saber qué cosechar. | `Python` `YOLOv8` `OpenCV` |
 | [**reequip_albion_bot**](https://github.com/kotonitro/reequip_albion_bot) | Bot de Discord para Albion Online: registra bajas por composición (KITE/BRAWL) y lleva un registro de ganks y reequipamiento. | `Go` `discordgo` |
 | [**Proyecto_ISW_2025_2**](https://github.com/kotonitro/Proyecto_ISW_2025_2) | Proyecto del ramo Ingeniería de Software: frontend en React + backend en Node.js/Express + PostgreSQL. | `JavaScript` `React` `PostgreSQL` |
 
@@ -70,13 +102,14 @@ Desarrollador de software y **egresado de la Universidad del Bío-Bío**, Chile.
 ## Contacto
 
 <p align="center">
-  <a href="https://x.com/kotonitro1"><img src="https://img.shields.io/badge/X-@kotonitro1-0F172A?style=for-the-badge&logo=x&logoColor=white&labelColor=1E293B" alt="X (Twitter): @kotonitro1" /></a>
+  <a href="https://www.linkedin.com/in/kotonitro"><img src="https://img.shields.io/badge/LinkedIn-kotonitro-0F172A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E293B" alt="LinkedIn: kotonitro" /></a>
+  <a href="mailto:matiasmunoz070@gmail.com"><img src="https://img.shields.io/badge/Email-matiasmunoz070@gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1E293B" alt="Correo: matiasmunoz070@gmail.com" /></a>
   <a href="https://github.com/kotonitro"><img src="https://img.shields.io/badge/GitHub-kotonitro-0F172A?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B" alt="GitHub: kotonitro" /></a>
-  <a href="https://github.com/kotonitro?tab=repositories"><img src="https://img.shields.io/badge/Repos-explorar-0F172A?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B" alt="Explorar repositorios" /></a>
+  <a href="https://x.com/kotonitro1"><img src="https://img.shields.io/badge/X-@kotonitro1-0F172A?style=for-the-badge&logo=x&logoColor=white&labelColor=1E293B" alt="X (Twitter): @kotonitro1" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <sub>Matías Muñoz (Kotonitro) · Chile</sub>
+  <sub>Matías Muñoz Silva (Kotonitro) · Concepción, Chile</sub>
 </p>

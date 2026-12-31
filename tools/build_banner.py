@@ -154,7 +154,7 @@ def main():
     cx = x0 + pw + 10 + sw + 7
     parts.append(f'<rect class="cursor" x="{_fmt(cx)}" y="{ty - 15}" width="9" height="19" rx="1.5" fill="#38BDF8"/>')
 
-    foot, _ = text(jb_reg, "github.com/kotonitro · Chile", 13, x0, 340, "#64748B", tracking=0.4)
+    foot, _ = text(jb_reg, "github.com/kotonitro · Concepción, Chile", 13, x0, 340, "#64748B", tracking=0.4)
     parts.append(foot)
 
     # --- esquinas ---
